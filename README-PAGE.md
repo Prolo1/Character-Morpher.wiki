@@ -1,4 +1,4 @@
-This is more of a test than anything else.
+This is more of a test page than anything else.
 
 [![Latest release](https://img.shields.io/github/release/Prolo1/Character-Morpher.svg?style=flat)](https://github.com/Prolo1/Character-Morpher/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Prolo1/Character-Morpher/total.svg?style=flat)](https://github.com/Prolo1/Character-Morpher/releases)
